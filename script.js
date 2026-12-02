@@ -432,6 +432,6 @@ messageButton.addEventListener('click',ujUzenet)
 
 function ujUzenet() {
     //console.log('ráklikkeltél a gombra');
-    const veletlen = Math.floor(Math.random()*10)
+    const veletlen = Math.floor(Math.random()*messages.length)
     console.log(veletlen);
 }
