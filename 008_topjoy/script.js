@@ -434,5 +434,5 @@ function ujUzenet() {
     //console.log('ráklikkeltél a gombra');
     const veletlen = Math.floor(Math.random()*messages.length)
     //console.log(veletlen);
-    messagebox.textContent = messages[]
+    messagebox.textContent = messages[veletlen]
 }
