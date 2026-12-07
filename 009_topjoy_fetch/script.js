@@ -18,11 +18,15 @@ async function uzikBetoltese() {
         if (!res.ok) {
             throw new Error(`HTTP hiba! Státusz: ${res.status}`);
         }
-        const text = await res.text();
-        messages = text
-            .split('\n')
-            .map(sor => sor.trim())
-            .filter(sor => sor.length > 0);
+        const uzikText = await res.text();
+        //console.log(typeof(uzikText))
+        //console.log(uzikText)
+        messages = uzikText.split('\n').map(sor=> sor.trim())
+
+
+
+
+
     } catch (error) {
         console.error('Hiba az üzenetek betöltésekor:', error);
         messageBox.textContent = 'Nem sikerült betölteni az üzeneteket!';
