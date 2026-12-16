@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #102e33;
+  color: #fff5dc;
+  font: 1rem/1.5 "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 32px 18px;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+main>p {
+  margin: 0 0 24px;
+}
+
+.muhely {
+  /* 2. Rendezd el a fát és a díszesdobozt Flexboxszal! */
+}
+
+section {
+  background: #fff5dc;
+  color: #193b36;
+  border-radius: 12px;
+  padding: 24px;
+  display: grid;
+  gap: 12px;
+}
+
+select,
+#kapcsolo {
+  font: inherit;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+#kapcsolo {
+  background: #803644;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+#fa {
+  width: min(100%, 360px);
+  aspect-ratio: 4 / 5;
+  position: relative;
+  overflow: hidden;
+  border-radius: 48% 48% 12px 12px;
+  background:
+    radial-gradient(ellipse at 50% 110%, #dcebe1 0 19%, transparent 19.5%),
+    radial-gradient(circle, #cedfdc 1px, transparent 2px) 7px 13px / 47px 63px,
+    linear-gradient(#0a202b, #366660);
+}
+
+.ag,
+.torzs,
+.csillag,
+.fuzer,
+.hely {
+  position: absolute;
+}
+
+.ag {
+  clip-path: polygon(50% 0, 100% 91%, 75% 88%, 78% 96%, 53% 92%, 41% 100%, 21% 91%, 0 95%);
+  background: linear-gradient(110deg, #499c70, #125843 75%);
+}
+
+.also {
+  inset: 36% 5% 13%;
+}
+
+.kozepso {
+  inset: 23% 14% 33%;
+}
+
+.felso {
+  inset: 12% 25% 52%;
+}
+
+.torzs {
+  inset: 76% 45% 5%;
+  background: #936540;
+}
+
+.csillag {
+  left: 50%;
+  top: 4%;
+  transform: translateX(-50%);
+  color: #ffda84;
+  font-size: 40px;
+}
+
+.fuzer {
+  height: 7%;
+  border-bottom: 4px dotted #68917c;
+  border-radius: 50%;
+  transform: rotate(9deg);
+}
+
+.elso {
+  inset: 30% 34% auto;
+}
+
+.masodik {
+  inset: 51% 24% auto;
+}
+
+.vilagit .fuzer {
+  border-color: #ffe495;
+  filter: drop-shadow(0 0 5px #ffcf5d);
+}
+
+.hely {
+  transform: translate(-50%, -50%);
+  width: 9%;
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px dashed #d1e5c4;
+  background-color: #285d4a;
+  cursor: pointer;
+}
+
+.disz {
+  border: 1px solid #fffa;
+  background-image: radial-gradient(circle at 30% 25%, #fffd, transparent 25%, transparent 53%, #0005);
+}
+
+button:focus-visible,
+select:focus-visible {
+  outline: 3px solid #efae36;
+  outline-offset: 3px;
+}
